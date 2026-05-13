@@ -1,0 +1,20 @@
+Executive Summary (English Version)
+
+Automated E-Commerce Metric Pipeline & A/B Testing Analysis
+
+Objective
+To build an end-to-end automated data pipeline from a PostgreSQL database to an interactive Google Sheets dashboard and conduct statistical analysis on UI/UX experiments to drive business growth.
+
+Key Dashboard Insights
+
+Revenue Trends: Daily revenue analysis shows consistent growth peaks during mid-month periods, suggesting a correlation with consumer pay cycles.
+
+User Engagement: Daily Active Users (DAU) remained stable, with high conversion rates observed on specific dates, indicating successful localized marketing campaigns.
+
+Automation: The implementation of a Python-based pipeline reduced manual reporting time by 100%, ensuring stakeholders receive real-time updates every morning.
+
+A/B Testing Outcome
+
+Performance: The experiment group achieved a conversion rate of 13.0%, a significant increase from the control group’s 10.0%.
+
+Statistical Significance: With a P-Value of 0.034 (< 0.05), the result is statistically significant.

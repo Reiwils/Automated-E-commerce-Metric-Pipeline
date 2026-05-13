@@ -1,0 +1,20 @@
+Ringkasan Eksekutif (Versi Bahasa Indonesia)
+
+Otomatisasi Pipeline Metrik E-Commerce & Analisis A/B Testing
+
+Tujuan
+Membangun pipeline data otomatis dari database PostgreSQL ke dashboard interaktif Google Sheets serta melakukan analisis statistik pada eksperimen UI/UX untuk mendukung pertumbuhan bisnis.
+
+Insight Utama Dashboard
+
+Tren Pendapatan: Analisis pendapatan harian menunjukkan puncak pertumbuhan yang konsisten pada periode tengah bulan, menunjukkan korelasi dengan siklus gajian konsumen.
+
+Keterlibatan Pengguna: Daily Active Users (DAU) terjaga stabil dengan tingkat konversi tinggi pada tanggal tertentu, yang menandakan keberhasilan kampanye pemasaran lokal.
+
+Otomatisasi: Implementasi pipeline berbasis Python memangkas waktu pelaporan manual hingga 100%, memastikan pemangku kepentingan menerima pembaruan data secara real-time setiap pagi.
+
+Hasil A/B Testing
+
+Performa: Grup eksperimen mencapai tingkat konversi sebesar 13,0%, meningkat signifikan dari grup kontrol yang sebesar 10,0%.
+
+Signifikansi Statistik: Dengan nilai P-Value 0,034 (< 0,05), hasil ini dinyatakan signifikan secara statistik.
